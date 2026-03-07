@@ -175,7 +175,7 @@ An annual weed resembling a smaller, wild version of the poinsettia. Like its fa
 ### 19. Parasol Leaf
 **Scientific Name:** *Macaranga tanarius*
 
-<img src="images/Parasol Leaf Tree.jpg" alt="Parasol Leaf Tree" width="300"/>
+<img src="images/Parasol Leaf  Tree.jpg" alt="Parasol Leaf Tree" width="300"/>
 
 A small, fast-growing tree commonly found in coastal and secondary forests in Southeast Asia and the Pacific. It has very large, rounded, shield-shaped leaves (peltate) that resemble a parasol or umbrella, which is where it gets its name. The leaves are often used as natural wrapping material. It is a pioneer species, quickly colonizing open areas.
 
@@ -206,7 +206,7 @@ The model was trained using the following hyperparameters, chosen to balance lea
 - **Number of images per class ≥ 250**  
   The dataset contains at least 250 images for each of the 20 plant species, ensuring sufficient data for the model to learn distinguishing visual features effectively.
 
-<img src="images/Training_Settings.jpg" alt="Training Settings" width="500"/>
+<img src="images/Training Model.png" alt="Training Settings" width="300"/>
 
 ---
 
@@ -214,4 +214,4 @@ The model was trained using the following hyperparameters, chosen to balance lea
 
 The model's performance was evaluated using a separate test dataset. Below are the key evaluation metrics and visualizations:
 
-<img src="images/Under_the_hood.jpg" alt="Model Evaluation Results" width="700"/>
+<img src="images/Overall Acurracy.png" alt="Model Evaluation Results" width="300"/>

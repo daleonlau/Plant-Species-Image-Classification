@@ -175,7 +175,7 @@ An annual weed resembling a smaller, wild version of the poinsettia. Like its fa
 ### 19. Parasol Leaf
 **Scientific Name:** *Macaranga tanarius*
 
-<img src="images/Parasol Leaf  Tree.jpg" alt="Parasol Leaf Tree" width="300"/>
+<img src="images/Parasol%20Leaf%20%20Tree.jpg" alt="Parasol Leaf Tree" width="300"/>
 
 A small, fast-growing tree commonly found in coastal and secondary forests in Southeast Asia and the Pacific. It has very large, rounded, shield-shaped leaves (peltate) that resemble a parasol or umbrella, which is where it gets its name. The leaves are often used as natural wrapping material. It is a pioneer species, quickly colonizing open areas.
 
@@ -206,7 +206,7 @@ The model was trained using the following hyperparameters, chosen to balance lea
 - **Number of images per class ≥ 250**  
   The dataset contains at least 250 images for each of the 20 plant species, ensuring sufficient data for the model to learn distinguishing visual features effectively.
 
-<img src="images/Training Model.png" alt="Training Settings" width="300"/>
+<img src="images/Training%20Model.png" alt="Training Settings" width="300"/>
 
 ---
 
@@ -214,4 +214,34 @@ The model was trained using the following hyperparameters, chosen to balance lea
 
 The model's performance was evaluated using a separate test dataset. Below are the key evaluation metrics and visualizations:
 
-<img src="images/Overall Acurracy.png" alt="Model Evaluation Results" width="300"/>
+<img src="images/Overall%20Acurracy.png" alt="Overall Model Accuracy" width="300"/>
+
+---
+
+## E. Model Testing
+
+Below are 10 testing screenshots from the Preview section showing the model's predictions on sample images:
+
+<div style="display: flex; flex-wrap: wrap; gap: 10px; justify-content: center;">
+  <img src="1.png" alt="Test Result 1" width="300"/>
+  <img src="2.png" alt="Test Result 2" width="300"/>
+  <img src="3.png" alt="Test Result 3" width="300"/>
+  <img src="4.png" alt="Test Result 4" width="300"/>
+  <img src="5.png" alt="Test Result 5" width="300"/>
+  <img src="6.png" alt="Test Result 6" width="300"/>
+  <img src="7.png" alt="Test Result 7" width="300"/>
+  <img src="8.png" alt="Test Result 8" width="300"/>
+  <img src="9.png" alt="Test Result 9" width="300"/>
+  <img src="10.png" alt="Test Result 10" width="300"/>
+</div>
+
+
+Exported Teachable Machine model files
+https://drive.google.com/file/d/1qLwNpm_uWzliVEBepKfUeh1GaJwHA5Pl/view?usp=sharing
+
+
+Dataset Screenshots
+<img src="10.png" alt="Test Result 10" width="300"/>
+
+Training Screenshot
+<img src="10.png" alt="Test Result 10" width="300"/>

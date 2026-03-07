@@ -1,1 +1,181 @@
-# Plant-Species-Image-Classification
+# Euphorbiaceae Family Image Classification Project
+
+## A. Project Overview
+
+This project focuses on developing an image classification model for identifying plants from the **Euphorbiaceae family** using digital images. The model is trained on a dataset containing images of different species within this family, grouped into 20 classes. By learning visual features such as leaf shape and arrangement, growth form (tree, shrub, succulent), inflorescence structure (the unique cyathium), and fruit morphology, the model can automatically classify an input image into the correct Euphorbiaceae species.
+
+The purpose of this image classification model is to assist in the accurate and efficient identification of Euphorbiaceae plants. This system can help students, researchers, and the general public recognize these diverse and often confusing species without requiring expert botanical knowledge. It also aims to support applications in education, horticulture, agriculture (identifying crops like Cassava vs. weeds), and safety (recognizing toxic or irritating species like the Sandbox Tree or Asthma Weed).
+
+---
+
+## B. Plant Descriptions and Common Names
+
+
+### 1. Asthma Weed
+**Scientific Name:** *Euphorbia hirta*
+
+<img src="images/asthma-weed.jpg" alt="Asthma Weed" width="300"/>
+
+A small, hairy annual weed common in tropical gardens and roadsides. Its leaves are opposite and often have a purple spot in the center. It produces small, clustered flower heads. In traditional medicine, it's used to treat respiratory conditions like asthma and bronchitis, hence its common name. The milky sap can be a mild skin irritant.
+
+---
+
+### 2. Buddha Belly Plant
+**Scientific Name:** *Jatropha podagrica*
+
+<img src="images/buddha-belly.jpg" alt="Buddha Belly Plant" width="300"/>
+
+A unique, succulent shrub with a swollen, bottle-shaped base (caudex), which is where it gets its name. It has large, lobed leaves that grow from the top of the stem. It produces clusters of small, bright coral-red flowers on long stalks. It is often grown as an ornamental curiosity in gardens and pots. All parts are toxic if ingested.
+
+---
+
+### 3. Cassava
+**Scientific Name:** *Manihot esculenta*
+
+<img src="images/cassava.jpg" alt="Cassava Plant" width="300"/>
+
+A woody shrub grown extensively as an annual crop in tropical regions for its edible, starchy tuberous roots. It has distinctive palmate leaves (shaped like a hand with fingers) with 5 to 7 lobes. Cassava is a major source of carbohydrates and is processed into products like tapioca, flour, and chips. **Important:** The raw roots and leaves are toxic due to cyanogenic compounds and must be properly cooked or processed before consumption.
+
+---
+
+### 4. Castor Bean
+**Scientific Name:** *Ricinus communis*
+
+<img src="images/castor-bean.jpg" alt="Castor Bean Plant" width="300"/>
+
+A fast-growing shrub that can reach tree-like proportions in tropical climates. It is famous for its large, star-shaped leaves with 5-12 deep lobes and serrated edges. The plant produces spiny, red or green seed capsules. The seeds themselves are beautiful, mottled, bean-like, and contain ricin, one of the most potent natural toxins. Castor oil, a laxative and industrial lubricant, is made from the seeds but is safe because the ricin is removed during processing.
+
+---
+
+### 5. Chinese Croton / Purging Croton
+**Scientific Name:** *Croton tiglium*
+
+<img src="images/chinese-croton.jpg" alt="Chinese Croton" width="300"/>
+
+A small tree native to Southeast Asia. It has oval, pointed leaves with finely toothed edges. The plant is the source of croton oil, a powerful purgative extracted from its seeds. This oil is a potent irritant and was historically used as a drastic laxative. The plant is highly toxic in all its parts. The name "Purging Croton" highlights its historical use as a drastic laxative.
+
+---
+
+### 6. Chinese Tallow Tree
+**Scientific Name:** *Triadica sebifera* (formerly *Sapium sebiferum*)
+
+<img src="images/chinese-tallow.jpg" alt="Chinese Tallow Tree" width="300"/>
+
+A deciduous tree known for its beautiful autumn colors and waxy seeds. Its leaves are simple, oval, and diamond-shaped, turning brilliant shades of yellow, orange, and red in the fall. The seeds are covered in a white, waxy tallow used historically for making candles and soap. It is considered a highly invasive species in the southeastern United States, where it displaces native vegetation.
+
+---
+
+### 7. Copperleaf
+**Scientific Name:** *Acalypha wilkesiana*
+
+<img src="images/copperleaf.jpg" alt="Copperleaf" width="300"/>
+
+A popular tropical shrub grown almost exclusively for its stunning, colorful foliage. The leaves are large, oval to serrated, and can be variegated in shades of copper, red, pink, purple, green, and white. The small, catkin-like flowers are insignificant compared to the brilliant leaves. It is widely used as a hedge or specimen plant in landscaping.
+
+---
+
+### 8. Croton
+**Scientific Name:** *Codiaeum variegatum*
+
+<img src="images/croton.jpg" alt="Garden Croton" width="300"/>
+
+One of the most flamboyant ornamental plants, a shrub famous for its incredibly diverse and brilliantly colored leaves. The leaves can be long, narrow, oval, or lobed, and are splashed with colors like yellow, orange, red, pink, and purple, often in striking patterns. They require bright light to maintain their vivid colors. The small flowers are inconspicuous.
+
+---
+
+### 9. Crown of Thorns
+**Scientific Name:** *Euphorbia milii*
+
+<img src="images/crown-of-thorns.jpg" alt="Crown of Thorns" width="300"/>
+
+A scrambling, succulent shrub native to Madagascar. Its name comes from its thick, thorny stems, which are covered in many sharp, grey spines. It produces small leaves that are mostly found on new growth. The showy parts are actually brightly colored bracts (modified leaves), usually red or pink, which surround the tiny, true flowers. It is a tough, drought-tolerant plant often grown as a houseplant or in dry gardens.
+
+---
+
+### 10. Devil's Backbone
+**Scientific Name:** *Euphorbia tithymaloides* (formerly *Pedilanthus tithymaloides*)
+
+<img src="images/devils-backbone.jpg" alt="Devil's Backbone" width="300"/>
+
+A unique succulent shrub with a distinctive, zig-zag shaped stem, which gives it its common name. The leaves are green, oval, and pointed, sometimes with variegated white or pink margins. It produces small, interesting bird-shaped flowers in red or pink bracts. It is a common and easy-to-grow ornamental.
+
+---
+
+### 11. Indian Spurge Tree
+**Scientific Name:** *Euphorbia neriifolia*
+
+<img src="images/indian-spurge.jpg" alt="Indian Spurge Tree" width="300"/>
+
+A succulent shrub or small tree with thick, fleshy, cactus-like branches. The branches are segmented and bear pairs of sharp thorns. Its leaves are fleshy, smooth, and grow only at the tips of the branches, resembling those of an oleander (Nerium). It is widely used in traditional medicine and as a living fence in its native India due to its formidable thorns and drought tolerance.
+
+---
+
+### 12. Pencil Tree / Pencil Cactus
+**Scientific Name:** *Euphorbia tirucalli*
+
+<img src="images/pencil-tree.jpg" alt="Pencil Tree" width="300"/>
+
+A bizarre, succulent shrub or small tree with slender, pencil-like, green branches and no visible leaves. It performs photosynthesis through its green stems. It can grow quite large and forms a dense, twiggy thicket. The milky sap is extremely toxic and a potent skin and eye irritant, capable of causing temporary blindness. It is often grown as an ornamental, sometimes in a "fire-stick" cultivar with red tips.
+
+---
+
+### 13. Poinsettia
+**Scientific Name:** *Euphorbia pulcherrima*
+
+<img src="images/poinsettia.jpg" alt="Poinsettia" width="300"/>
+
+The world's most famous Christmas plant. It is a shrub or small tree native to Mexico, renowned for its bright red and green display. The "flowers" are actually clusters of small, yellow true flowers surrounded by large, leaf-like bracts (modified leaves) which turn brilliant red. Modern cultivars also have pink, white, cream, and marbled bracts. Despite popular myths, it is only mildly toxic if ingested.
+
+---
+
+### 14. Rubber Tree
+**Scientific Name:** *Hevea brasiliensis*
+
+<img src="images/rubber-tree.jpg" alt="Rubber Tree" width="300"/>
+
+A tall, deciduous tree that is the world's primary source of natural rubber. Its bark is tapped to collect latex, a milky sap that is processed into rubber. It has trifoliate leaves (three leaflets) and produces small, fragrant flowers. It is native to the Amazon but is now widely cultivated in plantations across tropical Asia and Africa.
+
+---
+
+### 15. Sandbox Tree
+**Scientific Name:** *Hura crepitans*
+
+<img src="images/sandbox-tree.jpg" alt="Sandbox Tree" width="300"/>
+
+A massive, tropical American tree often called the "Monkey No-Climb" or "Dynamite Tree." The trunk is covered in sharp, conical spines. It has large, heart-shaped leaves. It is infamous for its pumpkin-shaped fruit, which explodes violently when ripe, splitting into segments and propelling its seeds with great force. All parts are highly toxic.
+
+---
+
+### 16. Snow on the Mountain
+**Scientific Name:** *Euphorbia marginata*
+
+<img src="images/snow-on-mountain.jpg" alt="Snow on the Mountain" width="300"/>
+
+An annual herb native to the central United States. It is grown for its attractive foliage; the upper leaves have broad, white margins, giving the plant the appearance of being dusted with snow. The tiny flowers are insignificant. It is often used in gardens for its cooling effect and as a cut flower. Its milky sap, like other Euphorbias, can be a skin irritant.
+
+---
+
+### 17. Spicy Jatropha
+**Scientific Name:** *Jatropha integerrima*
+
+<img src="images/spicy-jatropha.jpg" alt="Spicy Jatropha" width="300"/>
+
+A shrub or small tree that is a popular ornamental in tropical landscapes. It is valued for its long blooming season, producing clusters of small, vibrant red, pink, or magenta flowers throughout the year. The leaves are oval, sometimes with a fiddle-shaped or lobed base. It is drought-tolerant and attracts butterflies.
+
+---
+
+### 18. Wild Poinsettia
+**Scientific Name:** *Euphorbia cyathophora* (or *Euphorbia heterophylla*)
+
+<img src="images/wild-poinsettia.jpg" alt="Wild Poinsettia" width="300"/>
+
+An annual weed resembling a smaller, wild version of the poinsettia. Like its famous relative, the color comes from red (or sometimes orange or yellow) bracts at the top of the plant. It is a common weed in disturbed areas, fields, and gardens. It is native to tropical America.
+
+---
+
+### 19. Parasol Leaf
+**Scientific Name:** *Macaranga tanarius*
+
+<img src="images/parasol-leaf.jpg" alt="Parasol Leaf Tree" width="300"/>
+
+A small, fast-growing tree commonly found in coastal and secondary forests in Southeast Asia and the Pacific. It has very large, rounded, shield-shaped leaves (peltate) that resemble a parasol or umbrella, which is where it gets its name. The leaves are often used as natural wrapping material. It is a pioneer species, quickly colonizing open areas.
